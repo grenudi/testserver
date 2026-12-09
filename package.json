@@ -8,7 +8,7 @@
     "start": "node server.js"
   },
   "author": "grenudi",
-  "license": "MIT",
+  "license": "0BSD",
   "dependencies": {
     "express": "^4.16.3"
   },
